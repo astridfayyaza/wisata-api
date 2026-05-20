@@ -1,0 +1,32 @@
+[
+  {
+    "id": "borobudur",
+    "nama": "Candi Borobudur",
+    "lokasi": "Magelang, Jawa Tengah",
+    "imageId": "borobudur"
+  },
+  {
+    "id": "raja_ampat",
+    "nama": "Raja Ampat",
+    "lokasi": "Papua Barat",
+    "imageId": "raja_ampat"
+  },
+  {
+    "id": "bali",
+    "nama": "Pantai Kuta",
+    "lokasi": "Badung, Bali",
+    "imageId": "bali"
+  },
+  {
+    "id": "komodo",
+    "nama": "Pulau Komodo",
+    "lokasi": "Nusa Tenggara Timur",
+    "imageId": "komodo"
+  },
+  {
+    "id": "bromo",
+    "nama": "Gunung Bromo",
+    "lokasi": "Probolinggo, Jawa Timur",
+    "imageId": "bromo"
+  }
+]
